@@ -4,8 +4,10 @@ How this repo is published. Read it before you add, move or link a file here.
 
 ## Two sites, one repo
 
-This repo is the source for two Cloudflare Pages sites. Nothing here is served
-from GitHub.
+This repo, `NerdGr8/swingtribe-media` (renamed from `swingtribe-release-media`
+on 2026-12-03), is the source for two Cloudflare Pages sites. Nothing here is
+served from GitHub. GitHub redirects the old name, so an old clone or link
+still works, but write the new one.
 
 | Site | Who can open it | What it holds |
 | --- | --- | --- |
@@ -35,8 +37,8 @@ There is no deploy step to run and no workflow to dispatch.
 
 Things that decide something:
 
-- **The repo is private, and that is fine.** Cloudflare reads it through its
-  GitHub app, not over public URLs.
+- **The repo can be private.** Cloudflare reads it through its GitHub app, not
+  over public URLs. One thing still reads it publicly, below.
 - **Paths keep the old layout.** `banners/` at the artwork root, `help/` beside
   it. A link moved from the old host only changes its host.
 - **No file over 25 MiB.** That is Cloudflare Pages' limit per file, and
@@ -49,6 +51,15 @@ Things that decide something:
 - **Cloudflare refuses Python's default user agent** (403). `curl` and Node's
   `fetch` get through. A Python script that checks these URLs sets its own
   `User-Agent`.
+
+## One thing still needs it public
+
+The tutorial videos sit on this repo's `social-videos` release, and
+`app-store-submission/social/stream.mjs` in the app repo tells Cloudflare
+Stream to copy each one from its public download link. A private repo's
+release links need a sign-in, so that copy fails. Before the repo goes
+private, move the videos somewhere public or upload them to Stream straight
+from the render job. Videos already in Stream keep playing.
 
 ## Do not deploy from a cloud session by hand
 

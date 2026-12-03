@@ -15,7 +15,7 @@ const require = createRequire(import.meta.url);
 const sharp = require('sharp');
 
 const REPO = process.cwd();
-const [OWNER, NAME] = (process.env.GITHUB_REPOSITORY || 'NerdGr8/swingtribe-release-media').split('/');
+const [OWNER, NAME] = (process.env.GITHUB_REPOSITORY || 'NerdGr8/swingtribe-media').split('/');
 const BRANCH = process.env.GITHUB_REF_NAME || 'main';
 const MAX_W = parseInt(process.env.MAX_W || '1000', 10);
 const QUALITY = parseInt(process.env.JPEG_QUALITY || '84', 10);

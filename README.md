@@ -1,4 +1,4 @@
-# swingtribe-release-media
+# swingtribe-media
 
 Host for SwingTribe release screenshots, artwork and help media used by the **weekly release
 email** (the `weekly-release-email` skill in `NerdGr8/swingtribe-app`).
