@@ -1,9 +1,12 @@
 # SwingTribe banners, social adverts and release posts
 
-**[Open the proof sheet](https://nerdgr8.github.io/swingtribe-release-media/)**
-to browse all 117 boards at their true shape, filter by surface, and click
-through to any file. It is published from this folder by
-`.github/workflows/pages.yml` on every push to `main`.
+**[Open the proof sheet](https://artwork.swingtribe.app/)**
+to browse every board at its true shape, filter by surface, and click through
+to any file. It sits behind a sign-in (an emailed code), and Cloudflare
+publishes it from this folder on every push to `main`. See `../CLAUDE.md`.
+
+Print files for the pop-up ovals and bench panels are at
+[artwork.swingtribe.app/popup-bench/](https://artwork.swingtribe.app/popup-bench/).
 
 <p align="center">
   <img src="social/social-square-compare.png" width="30%" alt="More than a scorecard: a scoring app beside SwingTribe">

@@ -1,14 +1,14 @@
 # swingtribe-release-media
 
-Public host for SwingTribe release screenshots used by the **weekly release
+Host for SwingTribe release screenshots, artwork and help media used by the **weekly release
 email** (the `weekly-release-email` skill in `NerdGr8/swingtribe-app`).
 
 ## Why this repo exists
 
-The email builder runs in a sandbox that **can't download private release
-assets**, but it **can** read public GitHub files over
-`raw.githubusercontent.com`. Hosting screenshots here (public) keeps the app repo
-free of image bloat and makes them fetchable at build time.
+Emails and guides need pictures on a public URL that never moves. Hosting
+them here keeps the app repo free of image bloat, and Cloudflare serves them at
+`https://media.swingtribe.app`. How the two sites are built, and what goes on
+which, is in [CLAUDE.md](CLAUDE.md).
 
 ## Layout
 
@@ -50,7 +50,22 @@ so it never loops. No secrets — it uses this repo's own token.
 The email skill reads:
 
 ```
-https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/index.json
+https://media.swingtribe.app/index.json
 ```
+
+## Where it is published
+
+This repo is **private**. Cloudflare Pages reads it through its GitHub app and
+rebuilds two sites on every push to main, with `scripts/build-site.sh`:
+
+- `https://media.swingtribe.app`: open to everyone. Help guide media,
+  `common/`, `pr-*/`, `index.json` and the golf day pack. Anything a golfer,
+  an email or a public page loads belongs here.
+- `https://artwork.swingtribe.app`: every board in `banners/`, behind
+  Cloudflare Access (an emailed sign-in code, allow list in the Access app
+  "SwingTribe print artwork").
+
+Links to the old GitHub Pages and raw.githubusercontent.com hosts stop
+working once the repo is private. Every link in the app repo has moved.
 
 and then fetches each image's `url`.

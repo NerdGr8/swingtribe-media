@@ -20,7 +20,12 @@ const BRANCH = process.env.GITHUB_REF_NAME || 'main';
 const MAX_W = parseInt(process.env.MAX_W || '1000', 10);
 const QUALITY = parseInt(process.env.JPEG_QUALITY || '84', 10);
 const KEEP = parseInt(process.env.KEEP_PRS || '60', 10);
-const rawBase = `https://raw.githubusercontent.com/${OWNER}/${NAME}/${BRANCH}`;
+// Image URLs point at the open media site, not raw.githubusercontent.com: this
+// repo is private, so raw links answer 404 to everyone, including the mail
+// clients loading a sent weekly email. Cloudflare Pages rebuilds the site from
+// main (scripts/build-site.sh media), so a pushed screenshot is live there
+// within minutes.
+const rawBase = (process.env.MEDIA_BASE || 'https://media.swingtribe.app').replace(/\/$/, '');
 const IMG = /\.(png|jpe?g|webp)$/i;
 
 const prDirs = fs.readdirSync(REPO, { withFileTypes: true })

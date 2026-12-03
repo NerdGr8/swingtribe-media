@@ -8,7 +8,7 @@
       "images": [
         {
           "file": "01_upcoming_games_widget.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1084/01_upcoming_games_widget.jpg",
+          "url": "https://media.swingtribe.app/pr-1084/01_upcoming_games_widget.jpg",
           "caption": "",
           "primary": true,
           "w": 680,
@@ -17,7 +17,7 @@
         },
         {
           "file": "02_handicap_widget.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1084/02_handicap_widget.jpg",
+          "url": "https://media.swingtribe.app/pr-1084/02_handicap_widget.jpg",
           "caption": "",
           "primary": false,
           "w": 680,
@@ -26,7 +26,7 @@
         },
         {
           "file": "03_oom_rankings_widget.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1084/03_oom_rankings_widget.jpg",
+          "url": "https://media.swingtribe.app/pr-1084/03_oom_rankings_widget.jpg",
           "caption": "",
           "primary": false,
           "w": 680,
@@ -35,7 +35,7 @@
         },
         {
           "file": "04_fairdrop_widget.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1084/04_fairdrop_widget.jpg",
+          "url": "https://media.swingtribe.app/pr-1084/04_fairdrop_widget.jpg",
           "caption": "",
           "primary": false,
           "w": 680,
@@ -44,7 +44,7 @@
         },
         {
           "file": "05_payments_widget.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1084/05_payments_widget.jpg",
+          "url": "https://media.swingtribe.app/pr-1084/05_payments_widget.jpg",
           "caption": "",
           "primary": false,
           "w": 680,
@@ -53,7 +53,7 @@
         },
         {
           "file": "06_creator_registered.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1084/06_creator_registered.jpg",
+          "url": "https://media.swingtribe.app/pr-1084/06_creator_registered.jpg",
           "caption": "",
           "primary": false,
           "w": 780,
@@ -62,7 +62,7 @@
         },
         {
           "file": "07_admin_empty_roster_still_manageable.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1084/07_admin_empty_roster_still_manageable.jpg",
+          "url": "https://media.swingtribe.app/pr-1084/07_admin_empty_roster_still_manageable.jpg",
           "caption": "",
           "primary": false,
           "w": 780,
@@ -71,7 +71,7 @@
         },
         {
           "file": "08_tribe_admin_fab.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1084/08_tribe_admin_fab.jpg",
+          "url": "https://media.swingtribe.app/pr-1084/08_tribe_admin_fab.jpg",
           "caption": "",
           "primary": false,
           "w": 780,
@@ -80,7 +80,7 @@
         },
         {
           "file": "09_regular_member_no_fab.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1084/09_regular_member_no_fab.jpg",
+          "url": "https://media.swingtribe.app/pr-1084/09_regular_member_no_fab.jpg",
           "caption": "",
           "primary": false,
           "w": 780,
@@ -95,7 +95,7 @@
       "images": [
         {
           "file": "01-leaderboard.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1104/01-leaderboard.jpg",
+          "url": "https://media.swingtribe.app/pr-1104/01-leaderboard.jpg",
           "caption": "Redesigned card leaderboard",
           "primary": true,
           "w": 1000,
@@ -104,7 +104,7 @@
         },
         {
           "file": "02-teams.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1104/02-teams.jpg",
+          "url": "https://media.swingtribe.app/pr-1104/02-teams.jpg",
           "caption": "",
           "primary": false,
           "w": 1000,
@@ -113,7 +113,7 @@
         },
         {
           "file": "03-ryder-cup.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1104/03-ryder-cup.jpg",
+          "url": "https://media.swingtribe.app/pr-1104/03-ryder-cup.jpg",
           "caption": "",
           "primary": false,
           "w": 390,
@@ -122,7 +122,7 @@
         },
         {
           "file": "04-knockout.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1104/04-knockout.jpg",
+          "url": "https://media.swingtribe.app/pr-1104/04-knockout.jpg",
           "caption": "",
           "primary": false,
           "w": 390,
@@ -137,7 +137,7 @@
       "images": [
         {
           "file": "01_entry.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1108/01_entry.jpg",
+          "url": "https://media.swingtribe.app/pr-1108/01_entry.jpg",
           "caption": "",
           "primary": true,
           "w": 1000,
@@ -146,7 +146,7 @@
         },
         {
           "file": "03_card_bold.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1108/03_card_bold.jpg",
+          "url": "https://media.swingtribe.app/pr-1108/03_card_bold.jpg",
           "caption": "",
           "primary": false,
           "w": 1000,
@@ -155,7 +155,7 @@
         },
         {
           "file": "04_card_minimal.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1108/04_card_minimal.jpg",
+          "url": "https://media.swingtribe.app/pr-1108/04_card_minimal.jpg",
           "caption": "",
           "primary": false,
           "w": 1000,
@@ -164,7 +164,7 @@
         },
         {
           "file": "05_card_spotlight.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1108/05_card_spotlight.jpg",
+          "url": "https://media.swingtribe.app/pr-1108/05_card_spotlight.jpg",
           "caption": "",
           "primary": false,
           "w": 1000,
@@ -173,7 +173,7 @@
         },
         {
           "file": "06_card_chyron.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1108/06_card_chyron.jpg",
+          "url": "https://media.swingtribe.app/pr-1108/06_card_chyron.jpg",
           "caption": "",
           "primary": false,
           "w": 1000,
@@ -182,7 +182,7 @@
         },
         {
           "file": "07_card_panel.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1108/07_card_panel.jpg",
+          "url": "https://media.swingtribe.app/pr-1108/07_card_panel.jpg",
           "caption": "",
           "primary": false,
           "w": 1000,
@@ -191,7 +191,7 @@
         },
         {
           "file": "08_leaderboard_final_stableford.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1108/08_leaderboard_final_stableford.jpg",
+          "url": "https://media.swingtribe.app/pr-1108/08_leaderboard_final_stableford.jpg",
           "caption": "",
           "primary": false,
           "w": 1000,
@@ -200,7 +200,7 @@
         },
         {
           "file": "09_leaderboard_final_stroke.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1108/09_leaderboard_final_stroke.jpg",
+          "url": "https://media.swingtribe.app/pr-1108/09_leaderboard_final_stroke.jpg",
           "caption": "",
           "primary": false,
           "w": 1000,
@@ -209,7 +209,7 @@
         },
         {
           "file": "10_leaderboard_live.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1108/10_leaderboard_live.jpg",
+          "url": "https://media.swingtribe.app/pr-1108/10_leaderboard_live.jpg",
           "caption": "",
           "primary": false,
           "w": 1000,
@@ -218,7 +218,7 @@
         },
         {
           "file": "11_leaderboard_story.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1108/11_leaderboard_story.jpg",
+          "url": "https://media.swingtribe.app/pr-1108/11_leaderboard_story.jpg",
           "caption": "",
           "primary": false,
           "w": 1000,
@@ -227,7 +227,7 @@
         },
         {
           "file": "12_recent_game_widget.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1108/12_recent_game_widget.jpg",
+          "url": "https://media.swingtribe.app/pr-1108/12_recent_game_widget.jpg",
           "caption": "",
           "primary": false,
           "w": 430,
@@ -236,7 +236,7 @@
         },
         {
           "file": "13_composer_preview.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1108/13_composer_preview.jpg",
+          "url": "https://media.swingtribe.app/pr-1108/13_composer_preview.jpg",
           "caption": "",
           "primary": false,
           "w": 828,
@@ -245,7 +245,7 @@
         },
         {
           "file": "14_recent_round_card.jpg",
-          "url": "https://raw.githubusercontent.com/NerdGr8/swingtribe-release-media/main/pr-1108/14_recent_round_card.jpg",
+          "url": "https://media.swingtribe.app/pr-1108/14_recent_round_card.jpg",
           "caption": "",
           "primary": false,
           "w": 1000,
