@@ -52,14 +52,14 @@ Things that decide something:
   `fetch` get through. A Python script that checks these URLs sets its own
   `User-Agent`.
 
-## One thing still needs it public
+## The tutorial videos
 
-The tutorial videos sit on this repo's `social-videos` release, and
-`app-store-submission/social/stream.mjs` in the app repo tells Cloudflare
-Stream to copy each one from its public download link. A private repo's
-release links need a sign-in, so that copy fails. Before the repo goes
-private, move the videos somewhere public or upload them to Stream straight
-from the render job. Videos already in Stream keep playing.
+The `social-videos` release here holds a copy of every tutorial video, for
+people who want the file. The apps do not play it. They play Cloudflare
+Stream, and `app-store-submission/social/stream.mjs` in the app repo uploads
+each render straight to Stream from the job that made it. So the release can
+go private with the repo and no video stops playing. Never point Stream at a
+release link again.
 
 ## Do not deploy from a cloud session by hand
 
