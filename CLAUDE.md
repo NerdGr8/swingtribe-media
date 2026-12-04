@@ -7,7 +7,9 @@ How this repo is published. Read it before you add, move or link a file here.
 This repo, `NerdGr8/swingtribe-media` (renamed from `swingtribe-release-media`
 on 2026-12-03), is the source for two Cloudflare Pages sites. Nothing here is
 served from GitHub. GitHub redirects the old name, so an old clone or link
-still works, but write the new one.
+still works, but write the new one. Both Pages projects follow the repo by
+its id, so the rename needed no change in Cloudflare, though its dashboard may
+still show the old name.
 
 | Site | Who can open it | What it holds |
 | --- | --- | --- |
